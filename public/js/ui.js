@@ -291,6 +291,7 @@ export function errorMessage(title, text, { retry = true } = {}) {
 const NAV = [
   { key: 'home', label: 'Map', href: 'index.html' },
   { key: 'explore', label: 'Explore', href: 'explore.html' },
+  { key: 'insights', label: 'Insights', href: 'insights.html' },
 ];
 
 const brand = (extraClass = '') =>
@@ -350,7 +351,6 @@ export function mountChrome(active) {
       </div>
       <nav aria-label="Footer navigation">
         ${NAV.map((l) => `<a href="${l.href}">${l.label}</a>`).join('')}
-        <a href="insights.html">Insights</a>
         <a href="report.html">Full report form</a>
         <a href="admin.html">Accessibility team</a>
         <a href="https://github.com/oviak0311/accessloop-3">Source code</a>
